@@ -1,0 +1,16 @@
+[
+  { "q": "How many days of paid annual leave do employees get?", "page": 2, "answerable": true },
+  { "q": "How many unused leave days can be carried forward?", "page": 2, "answerable": true },
+  { "q": "Which days must employees work from the office?", "page": 3, "answerable": true },
+  { "q": "How much is the home office allowance?", "page": 3, "answerable": true },
+  { "q": "Within how many days must expenses be submitted?", "page": 4, "answerable": true },
+  { "q": "What is the hotel limit per night?", "page": 4, "answerable": true },
+  { "q": "How long must a password be and how often is it changed?", "page": 5, "answerable": true },
+  { "q": "Who do I tell if my laptop is stolen and how fast?", "page": 5, "answerable": true },
+  { "q": "When do performance reviews happen?", "page": 6, "answerable": true },
+  { "q": "When does an employee become eligible for the bonus?", "page": 6, "answerable": true },
+  { "q": "In which year was the company founded and where is the head office?", "page": 1, "answerable": true },
+  { "q": "What is the company's policy on stock options?", "page": null, "answerable": false },
+  { "q": "Who won the 2018 football World Cup?", "page": null, "answerable": false },
+  { "q": "What is the capital of France?", "page": null, "answerable": false }
+]

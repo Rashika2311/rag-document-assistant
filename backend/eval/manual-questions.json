@@ -1,0 +1,107 @@
+[
+  {
+    "q": "What does error E-3307 mean?",
+    "page": 7,
+    "answerable": true
+  },
+  {
+    "q": "How do I fix E-5512?",
+    "page": 9,
+    "answerable": true
+  },
+  {
+    "q": "What causes error E-7709?",
+    "page": 11,
+    "answerable": true
+  },
+  {
+    "q": "Explain code E-4418",
+    "page": 8,
+    "answerable": true
+  },
+  {
+    "q": "What is E-2118?",
+    "page": 6,
+    "answerable": true
+  },
+  {
+    "q": "What should I do about error E-6601?",
+    "page": 10,
+    "answerable": true
+  },
+  {
+    "q": "What does E-8840 mean?",
+    "page": 12,
+    "answerable": true
+  },
+  {
+    "q": "What is part RT-WMK-X200?",
+    "page": 15,
+    "answerable": true
+  },
+  {
+    "q": "Which part number is the Ethernet cable?",
+    "page": 15,
+    "answerable": true
+  },
+  {
+    "q": "My internet is down and the modem is not responding, what is wrong?",
+    "page": 5,
+    "answerable": true
+  },
+  {
+    "q": "Wi-Fi is slow because too many gadgets are connected to the older band",
+    "page": 7,
+    "answerable": true
+  },
+  {
+    "q": "How many months of warranty do I get?",
+    "page": 14,
+    "answerable": true
+  },
+  {
+    "q": "How do I go back to the previous firmware version?",
+    "page": 13,
+    "answerable": true
+  },
+  {
+    "q": "What is the default login address of the router?",
+    "page": 3,
+    "answerable": true
+  },
+  {
+    "q": "What are the dimensions and weight?",
+    "page": 2,
+    "answerable": true
+  },
+  {
+    "q": "How quickly will support respond to a critical problem?",
+    "page": 16,
+    "answerable": true
+  },
+  {
+    "q": "What does a blinking red light mean?",
+    "page": 4,
+    "answerable": true
+  },
+  {
+    "q": "What is the price of the Orion X200?",
+    "page": null,
+    "answerable": false
+  },
+  {
+    "q": "Who won the 2018 football World Cup?",
+    "page": null,
+    "answerable": false
+  },
+  {
+    "q": "What does error E-9999 mean?",
+    "page": null,
+    "answerable": false
+  },
+  {
+    "q": "How do I bake a chocolate cake?",
+    "page": null,
+    "answerable": false
+  }
+]
