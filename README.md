@@ -248,11 +248,4 @@ Run these from `backend/`.
 - **Small evaluation set.** A held-out set of new questions would give a more honest score.
 - **Gemini free-tier limits** apply per project and can interrupt heavy use.
 
-## Roadmap
-
-- Automated tests (API and retrieval) with GitHub Actions
-- Job queue for document processing
-- Streaming answers
-- OCR for scanned PDFs
-- Cross-encoder reranking and smarter chunking
 
