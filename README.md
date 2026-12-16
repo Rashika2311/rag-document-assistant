@@ -256,6 +256,3 @@ Run these from `backend/`.
 - OCR for scanned PDFs
 - Cross-encoder reranking and smarter chunking
 
-## Author
-
-Built by **YOUR NAME** · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
